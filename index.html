@@ -1084,6 +1084,8 @@ function pageMaison(p) {
 function pageApropos() {
   const m = D.meta, avec = D.maisons.filter(x => x.site).length;
   const h = sur('Alambiscope') + '<h1>À propos</h1><p class="chapeau">Une carte pour situer les spiritueux de France et ceux qui les font.</p>' +
+    h2('Le projet') + para('Alambiscope est un projet du compte Instagram @amphi_bar. Il manque une distillerie, une information est fausse ? Écrivez-le en commentaire sous les vidéos du compte Instagram.') +
+    '<p><a class="btn" href="https://www.instagram.com/amphi_bar/" target="_blank" rel="noopener noreferrer">Voir le compte Instagram · @amphi_bar ↗</a></p>' +
     h2('Ce que montre la carte') + para(D.maisons.length + ' maisons et distilleries, placées à la mairie de leur commune, ' + D.ig.length + ' appellations (les indications géographiques françaises de boissons spiritueuses) tracées d’après les données ouvertes de l’INAO, et ' + D.cats.length + ' produits sans appellation : gin, vodka, pastis, liqueurs, vermouths…') +
     para('Cliquez un point pour ouvrir la fiche d’une maison ; les bulles chiffrées regroupent les maisons proches et s’ouvrent au zoom. Les zones colorées mènent aux appellations.') +
     h2('Méthode') + para('Les aires viennent des fichiers officiels et sont tracées à l’échelle de la commune. Les fiches relues sur un cahier des charges l’indiquent en bas de page ; les autres textes n’ont pas fait l’objet d’une vérification individuelle datée.') +
@@ -1092,7 +1094,7 @@ function pageApropos() {
     para('Les bouteilles sont dessinées : la silhouette indique un type de produit. Les degrés ne figurent que lorsqu’ils sont connus avec certitude.') +
     h2('Sources') + para(m.sources) + para(m.donnees, 'petit') +
     para('L’idée de cet atlas s’inspire de Vignoscope, atlas interactif des vins de France. Le code, les textes et l’habillage d’Alambiscope sont originaux.', 'petit') +
-    h2('Confidentialité') + para('Pas de compte, pas de mesure d’audience, rien n’est enregistré. Les polices de caractères sont chargées depuis Google Fonts quand vous êtes connecté ; les liens « Site officiel » ouvrent les sites des maisons dans un nouvel onglet.') +
+    h2('Confidentialité') + para('Pas de compte, pas de mesure d’audience, rien n’est enregistré. Les polices de caractères sont chargées depuis Google Fonts quand vous êtes connecté ; les liens « Site officiel » et le lien du compte Instagram s’ouvrent dans un nouvel onglet.') +
     h2('Version') + para('Alambiscope ' + m.version + ', construit le ' + m.construit + '.' + (m.contact ? ' Contact : ' + m.contact + '.' : ''), 'petit') +
     '<p class="sante">L’abus d’alcool est dangereux pour la santé, à consommer avec modération.</p>';
   return {h: h, c: {}};
